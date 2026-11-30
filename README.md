@@ -1,4 +1,3 @@
-[README_Prototype_3_Firebase_Schema.md](https://github.com/user-attachments/files/35628008/README_Prototype_3_Firebase_Schema.md)[README_Prototype_2_OpenCV_Vision.md](https://github.com/user-attachments/files/35628004/README_Prototype_2_OpenCV_Vision.md)
 # Prototype 2 — OpenCV Computer Vision Backend
 
 > **Slot Spotter Vision** | Real-time parking occupancy detection using Python + OpenCV
@@ -172,7 +171,11 @@ DATABASE_URL = "https://your-project-id-default-rtdb.asia-southeast1.firebasedat
 - This prototype is designed for a **tabletop demo** with diecast/miniature cars, not a production parking lot.
 
 
-[U# Prototype 3 — Firebase Realtime Database Schema & Virtual Overflow Layer
+
+
+
+
+U# Prototype 3 — Firebase Realtime Database Schema & Virtual Overflow Layer
 
 > **Slot Spotter Cloud Sync** | The low-latency database bridge between computer vision and mobile UI
 
