@@ -175,7 +175,7 @@ DATABASE_URL = "https://your-project-id-default-rtdb.asia-southeast1.firebasedat
 
 
 
-U# Prototype 3 — Firebase Realtime Database Schema & Virtual Overflow Layer
+# Prototype 3 — Firebase Realtime Database Schema & Virtual Overflow Layer
 
 > **Slot Spotter Cloud Sync** | The low-latency database bridge between computer vision and mobile UI
 
